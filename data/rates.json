@@ -1,376 +1,376 @@
 {
-  "updated": "2026-12-20T14:48:37+08:00",
+  "updated": "2026-12-21T15:34:04+08:00",
   "banks": [
     {
       "id": "bot",
       "name": "臺灣銀行",
       "source": "https://rate.bot.com.tw/twd?Lang=zh-TW",
-      "demand": 0.705,
-      "demand_savings": 0.825,
+      "demand": 0.785,
+      "demand_savings": 0.905,
       "time": {
         "36": {
-          "fixed": 1.745,
-          "floating": 1.745
+          "fixed": 1.87,
+          "floating": 1.87
         },
         "24": {
-          "fixed": 1.73,
-          "floating": 1.73
+          "fixed": 1.855,
+          "floating": 1.855
         },
         "12": {
-          "fixed": 1.7,
-          "floating": 1.69
+          "fixed": 1.825,
+          "floating": 1.815
         },
         "9": {
-          "fixed": 1.58,
-          "floating": 1.575
+          "fixed": 1.705,
+          "floating": 1.7
         },
         "6": {
-          "fixed": 1.465,
-          "floating": 1.46
+          "fixed": 1.59,
+          "floating": 1.585
         },
         "3": {
-          "fixed": 1.29,
-          "floating": 1.285
+          "fixed": 1.415,
+          "floating": 1.41
         },
         "1": {
-          "fixed": 1.225,
-          "floating": 1.225
+          "fixed": 1.35,
+          "floating": 1.35
         }
       },
       "savings": {
         "36": {
-          "fixed": 1.785,
-          "floating": 1.785
+          "fixed": 1.91,
+          "floating": 1.91
         },
         "24": {
-          "fixed": 1.75,
-          "floating": 1.75
+          "fixed": 1.875,
+          "floating": 1.875
         },
         "12": {
-          "fixed": 1.725,
-          "floating": 1.715
+          "fixed": 1.85,
+          "floating": 1.84
         }
       },
       "status": "ok",
-      "fetched": "2026-12-20T14:48:37+08:00"
+      "fetched": "2026-12-21T15:34:04+08:00"
     },
     {
       "id": "land",
       "name": "土地銀行",
       "source": "https://rate.landbank.com.tw/zh-TW/TWDInfo?mid=23",
-      "demand": 0.705,
-      "demand_savings": 0.825,
+      "demand": 0.785,
+      "demand_savings": 0.905,
       "time": {
         "1": {
-          "fixed": 1.225,
-          "floating": 1.225
+          "fixed": 1.35,
+          "floating": 1.35
         },
         "3": {
-          "fixed": 1.285,
-          "floating": 1.285
+          "fixed": 1.415,
+          "floating": 1.41
         },
         "6": {
-          "fixed": 1.46,
-          "floating": 1.46
+          "fixed": 1.59,
+          "floating": 1.585
         },
         "9": {
-          "fixed": 1.575,
-          "floating": 1.575
-        },
-        "12": {
-          "fixed": 1.7,
+          "fixed": 1.705,
           "floating": 1.7
         },
+        "12": {
+          "fixed": 1.825,
+          "floating": 1.815
+        },
         "24": {
-          "fixed": 1.705,
-          "floating": 1.71
+          "fixed": 1.865,
+          "floating": 1.865
         },
         "36": {
-          "fixed": 1.715,
-          "floating": 1.72
+          "fixed": 1.875,
+          "floating": 1.875
         }
       },
       "savings": {
         "12": {
-          "fixed": 1.725,
-          "floating": 1.725
+          "fixed": 1.85,
+          "floating": 1.84
         },
         "24": {
-          "fixed": 1.735,
-          "floating": 1.74
+          "fixed": 1.885,
+          "floating": 1.885
         },
         "36": {
-          "fixed": 1.745,
-          "floating": 1.75
+          "fixed": 1.895,
+          "floating": 1.895
         }
       },
       "status": "ok",
-      "fetched": "2026-12-20T14:48:37+08:00"
+      "fetched": "2026-12-21T15:34:04+08:00"
     },
     {
       "id": "tcb",
       "name": "合作金庫",
       "source": "https://www.tcb-bank.com.tw/personal-banking/deposit-exchange/deposit-rate/deposit-loans-rate/twd-deposit-rate",
-      "demand": 0.705,
-      "demand_savings": 0.825,
+      "demand": 0.785,
+      "demand_savings": 0.905,
       "time": {
         "1": {
-          "fixed": 1.225,
-          "floating": 1.225
+          "fixed": 1.35,
+          "floating": 1.35
         },
         "3": {
-          "fixed": 1.285,
-          "floating": 1.285
+          "fixed": 1.41,
+          "floating": 1.41
         },
         "6": {
-          "fixed": 1.465,
-          "floating": 1.46
+          "fixed": 1.59,
+          "floating": 1.585
         },
         "9": {
-          "fixed": 1.58,
-          "floating": 1.575
+          "fixed": 1.705,
+          "floating": 1.7
         },
         "12": {
-          "fixed": 1.7,
-          "floating": 1.69
+          "fixed": 1.825,
+          "floating": 1.815
         },
         "24": {
-          "fixed": 1.705,
-          "floating": 1.705
+          "fixed": 1.83,
+          "floating": 1.83
         },
         "36": {
-          "fixed": 1.71,
-          "floating": 1.71
+          "fixed": 1.835,
+          "floating": 1.835
         }
       },
       "savings": {
         "12": {
-          "fixed": 1.725,
-          "floating": 1.715
+          "fixed": 1.85,
+          "floating": 1.84
         },
         "24": {
-          "fixed": 1.73,
-          "floating": 1.73
+          "fixed": 1.855,
+          "floating": 1.855
         },
         "36": {
-          "fixed": 1.745,
-          "floating": 1.745
+          "fixed": 1.87,
+          "floating": 1.87
         }
       },
       "status": "ok",
-      "fetched": "2026-12-20T14:48:37+08:00"
+      "fetched": "2026-12-21T15:34:04+08:00"
     },
     {
       "id": "chb",
       "name": "彰化銀行",
       "source": "https://www.bankchb.com/frontend/G0210_020104_query.jsp",
-      "demand": 0.705,
-      "demand_savings": 0.855,
+      "demand": 0.785,
+      "demand_savings": 0.98,
       "time": {
         "1": {
-          "fixed": 1.225,
-          "floating": 1.225
+          "fixed": 1.35,
+          "floating": 1.35
         },
         "3": {
-          "fixed": 1.285,
-          "floating": 1.285
+          "fixed": 1.41,
+          "floating": 1.41
         },
         "6": {
-          "fixed": 1.435,
-          "floating": 1.435
+          "fixed": 1.56,
+          "floating": 1.56
         },
         "9": {
-          "fixed": 1.545,
-          "floating": 1.545
+          "fixed": 1.67,
+          "floating": 1.67
         },
         "12": {
-          "fixed": 1.7,
-          "floating": 1.69
+          "fixed": 1.825,
+          "floating": 1.815
         },
         "24": {
-          "fixed": 1.71,
-          "floating": 1.715
+          "fixed": 1.835,
+          "floating": 1.84
         },
         "36": {
-          "fixed": 1.715,
-          "floating": 1.715
+          "fixed": 1.84,
+          "floating": 1.84
         }
       },
       "savings": {
         "12": {
-          "fixed": 1.755,
-          "floating": 1.715
+          "fixed": 1.88,
+          "floating": 1.84
         },
         "24": {
-          "fixed": 1.76,
-          "floating": 1.795
+          "fixed": 1.885,
+          "floating": 1.92
         },
         "36": {
-          "fixed": 1.77,
-          "floating": 1.895
+          "fixed": 1.895,
+          "floating": 2.02
         }
       },
       "status": "ok",
-      "fetched": "2026-12-20T14:48:37+08:00"
+      "fetched": "2026-12-21T15:34:04+08:00"
     },
     {
       "id": "fcb",
       "name": "第一銀行",
       "source": "https://ebank.firstbank.com.tw/BATcpibWeb/html/FQ1001.html",
-      "demand": 0.705,
-      "demand_savings": 0.855,
+      "demand": 0.805,
+      "demand_savings": 0.98,
       "time": {
         "1": {
-          "fixed": 1.225,
-          "floating": 1.225
+          "fixed": 1.35,
+          "floating": 1.35
         },
         "3": {
-          "fixed": 1.285,
-          "floating": 1.285
+          "fixed": 1.41,
+          "floating": 1.41
         },
         "6": {
-          "fixed": 1.435,
-          "floating": 1.435
+          "fixed": 1.56,
+          "floating": 1.56
         },
         "9": {
-          "fixed": 1.545,
-          "floating": 1.545
+          "fixed": 1.67,
+          "floating": 1.67
         },
         "12": {
-          "fixed": 1.7,
-          "floating": 1.69
+          "fixed": 1.825,
+          "floating": 1.815
         },
         "24": {
-          "fixed": 1.715,
-          "floating": 1.715
+          "fixed": 1.84,
+          "floating": 1.84
         },
         "36": {
-          "fixed": 1.715,
-          "floating": 1.715
+          "fixed": 1.84,
+          "floating": 1.84
         }
       },
       "savings": {
         "12": {
-          "fixed": 1.755,
-          "floating": 1.715
+          "fixed": 1.89,
+          "floating": 1.84
         },
         "24": {
-          "fixed": 1.76,
-          "floating": 1.895
+          "fixed": 1.885,
+          "floating": 2.02
         },
         "36": {
-          "fixed": 1.77,
-          "floating": 1.895
+          "fixed": 1.895,
+          "floating": 2.02
         }
       },
       "status": "ok",
-      "fetched": "2026-12-20T14:48:37+08:00"
+      "fetched": "2026-12-21T15:34:04+08:00"
     },
     {
       "id": "mega",
       "name": "兆豐銀行",
       "source": "https://www.megabank.com.tw/personal/savings/deposit-service/rate/twd-rate",
-      "demand": 0.675,
-      "demand_savings": 0.805,
+      "demand": 0.8,
+      "demand_savings": 0.93,
       "time": {
         "1": {
-          "fixed": 1.225,
-          "floating": 1.225
+          "fixed": 1.35,
+          "floating": 1.35
         },
         "3": {
-          "fixed": 1.285,
-          "floating": 1.285
+          "fixed": 1.41,
+          "floating": 1.41
         },
         "6": {
-          "fixed": 1.445,
-          "floating": 1.445
+          "fixed": 1.57,
+          "floating": 1.57
         },
         "9": {
-          "fixed": 1.565,
-          "floating": 1.565
-        },
-        "12": {
-          "fixed": 1.7,
+          "fixed": 1.69,
           "floating": 1.69
         },
+        "12": {
+          "fixed": 1.825,
+          "floating": 1.815
+        },
         "24": {
-          "fixed": 1.7,
-          "floating": 1.705
+          "fixed": 1.825,
+          "floating": 1.83
         },
         "36": {
-          "fixed": 1.7,
-          "floating": 1.705
+          "fixed": 1.825,
+          "floating": 1.83
         }
       },
       "savings": {
         "12": {
-          "fixed": 1.725,
-          "floating": 1.715
+          "fixed": 1.85,
+          "floating": 1.84
         },
         "24": {
-          "fixed": 1.725,
-          "floating": 1.725
+          "fixed": 1.85,
+          "floating": 1.85
         },
         "36": {
-          "fixed": 1.725,
-          "floating": 1.73
+          "fixed": 1.85,
+          "floating": 1.855
         }
       },
       "status": "ok",
-      "fetched": "2026-12-20T14:48:37+08:00"
+      "fetched": "2026-12-21T15:34:04+08:00"
     },
     {
       "id": "tbb",
       "name": "臺灣企銀",
       "source": "https://www.tbb.com.tw/zh-tw/personal/deposits/inquiry/twd-interest-calculator",
-      "demand": 0.705,
-      "demand_savings": 0.825,
+      "demand": 0.805,
+      "demand_savings": 0.925,
       "time": {
         "1": {
-          "fixed": 1.225,
-          "floating": 1.225
+          "fixed": 1.35,
+          "floating": 1.35
         },
         "3": {
-          "fixed": 1.285,
-          "floating": 1.285
+          "fixed": 1.41,
+          "floating": 1.41
         },
         "6": {
-          "fixed": 1.435,
-          "floating": 1.435
+          "fixed": 1.56,
+          "floating": 1.56
         },
         "9": {
-          "fixed": 1.555,
-          "floating": 1.555
+          "fixed": 1.68,
+          "floating": 1.68
         },
         "12": {
-          "fixed": 1.7,
-          "floating": 1.69
+          "fixed": 1.825,
+          "floating": 1.815
         },
         "24": {
-          "fixed": 1.705,
-          "floating": 1.695
+          "fixed": 1.83,
+          "floating": 1.82
         },
         "36": {
-          "fixed": 1.71,
-          "floating": 1.7
+          "fixed": 1.835,
+          "floating": 1.825
         }
       },
       "savings": {
         "12": {
-          "fixed": 1.725,
-          "floating": 1.715
+          "fixed": 1.85,
+          "floating": 1.84
         },
         "24": {
-          "fixed": 1.76,
-          "floating": 1.745
+          "fixed": 1.885,
+          "floating": 1.87
         },
         "36": {
-          "fixed": 1.765,
-          "floating": 1.82
+          "fixed": 1.89,
+          "floating": 1.945
         }
       },
       "status": "ok",
-      "fetched": "2026-12-20T14:48:37+08:00"
+      "fetched": "2026-12-21T15:34:04+08:00"
     },
     {
       "id": "taishin",
@@ -423,7 +423,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2026-12-20T14:48:37+08:00"
+      "fetched": "2026-12-21T15:34:04+08:00"
     },
     {
       "id": "sinopac",
@@ -476,7 +476,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2026-12-20T14:48:37+08:00"
+      "fetched": "2026-12-21T15:34:04+08:00"
     },
     {
       "id": "obank",
@@ -529,7 +529,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2026-12-20T14:48:37+08:00"
+      "fetched": "2026-12-21T15:34:04+08:00"
     },
     {
       "id": "hsbc",
@@ -569,7 +569,7 @@
       },
       "savings": {},
       "status": "ok",
-      "fetched": "2026-12-20T14:48:37+08:00"
+      "fetched": "2026-12-21T15:34:04+08:00"
     },
     {
       "id": "next",
@@ -663,7 +663,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2026-12-20T14:48:37+08:00"
+      "fetched": "2026-12-21T15:34:04+08:00"
     },
     {
       "id": "cathay",
@@ -716,7 +716,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2026-12-20T14:48:37+08:00"
+      "fetched": "2026-12-21T15:34:04+08:00"
     },
     {
       "id": "esun",
@@ -769,7 +769,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2026-12-20T14:48:37+08:00"
+      "fetched": "2026-12-21T15:34:04+08:00"
     },
     {
       "id": "yuanta",
@@ -822,7 +822,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2026-12-20T14:48:37+08:00"
+      "fetched": "2026-12-21T15:34:04+08:00"
     },
     {
       "id": "kgi",
@@ -875,7 +875,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2026-12-20T14:48:37+08:00"
+      "fetched": "2026-12-21T15:34:04+08:00"
     },
     {
       "id": "scsb",
@@ -927,9 +927,8 @@
           "floating": 1.725
         }
       },
-      "status": "stale",
-      "fetched": "2026-12-18T14:54:43+08:00",
-      "error": "Page.goto: net::ERR_CONNECTION_REFUSED at https://ebank.scsb.com.tw/info/info/page#/info/ir/01/01\nCall log:\n  - navigating to \"https://ebank.scsb.com.tw/info/info/page#/info/ir/01/01\", waiting until \"domcontentloaded\"\n"
+      "status": "ok",
+      "fetched": "2026-12-21T15:34:04+08:00"
     },
     {
       "id": "ubot",
@@ -1023,7 +1022,7 @@
       },
       "savings": {},
       "status": "ok",
-      "fetched": "2026-12-20T14:48:37+08:00"
+      "fetched": "2026-12-21T15:34:04+08:00"
     },
     {
       "id": "entie",
@@ -1076,7 +1075,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2026-12-20T14:48:37+08:00"
+      "fetched": "2026-12-21T15:34:04+08:00"
     },
     {
       "id": "line",
@@ -1117,7 +1116,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2026-12-20T14:48:37+08:00"
+      "fetched": "2026-12-21T15:34:04+08:00"
     },
     {
       "id": "dbs",
@@ -1224,7 +1223,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2026-12-20T14:48:37+08:00"
+      "fetched": "2026-12-21T15:34:04+08:00"
     },
     {
       "id": "sunny",
@@ -1277,7 +1276,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2026-12-20T14:48:37+08:00"
+      "fetched": "2026-12-21T15:34:04+08:00"
     },
     {
       "id": "taichung",
@@ -1317,7 +1316,7 @@
       },
       "savings": {},
       "status": "ok",
-      "fetched": "2026-12-20T14:48:37+08:00"
+      "fetched": "2026-12-21T15:34:04+08:00"
     },
     {
       "id": "bop",
@@ -1370,7 +1369,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2026-12-20T14:48:37+08:00"
+      "fetched": "2026-12-21T15:34:04+08:00"
     },
     {
       "id": "hwatai",
@@ -1423,7 +1422,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2026-12-20T14:48:37+08:00"
+      "fetched": "2026-12-21T15:34:04+08:00"
     },
     {
       "id": "tstar",
@@ -1476,7 +1475,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2026-12-20T14:48:37+08:00"
+      "fetched": "2026-12-21T15:34:04+08:00"
     },
     {
       "id": "ktb",
@@ -1529,7 +1528,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2026-12-20T14:48:37+08:00"
+      "fetched": "2026-12-21T15:34:04+08:00"
     },
     {
       "id": "cota",
