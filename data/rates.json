@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T15:33:22+08:00",
+  "updated": "2026-12-24T15:39:07+08:00",
   "banks": [
     {
       "id": "bot",
@@ -52,7 +52,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2026-12-23T15:33:22+08:00"
+      "fetched": "2026-12-24T15:39:07+08:00"
     },
     {
       "id": "land",
@@ -105,7 +105,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2026-12-23T15:33:22+08:00"
+      "fetched": "2026-12-24T15:39:07+08:00"
     },
     {
       "id": "tcb",
@@ -158,7 +158,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2026-12-23T15:33:22+08:00"
+      "fetched": "2026-12-24T15:39:07+08:00"
     },
     {
       "id": "chb",
@@ -211,7 +211,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2026-12-23T15:33:22+08:00"
+      "fetched": "2026-12-24T15:39:07+08:00"
     },
     {
       "id": "fcb",
@@ -264,7 +264,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2026-12-23T15:33:22+08:00"
+      "fetched": "2026-12-24T15:39:07+08:00"
     },
     {
       "id": "mega",
@@ -317,7 +317,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2026-12-23T15:33:22+08:00"
+      "fetched": "2026-12-24T15:39:07+08:00"
     },
     {
       "id": "tbb",
@@ -370,7 +370,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2026-12-23T15:33:22+08:00"
+      "fetched": "2026-12-24T15:39:07+08:00"
     },
     {
       "id": "taishin",
@@ -423,7 +423,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2026-12-23T15:33:22+08:00"
+      "fetched": "2026-12-24T15:39:07+08:00"
     },
     {
       "id": "sinopac",
@@ -475,101 +475,102 @@
           "floating": 1.715
         }
       },
-      "status": "ok",
-      "fetched": "2026-12-23T15:33:22+08:00"
+      "status": "stale",
+      "fetched": "2026-12-23T15:33:22+08:00",
+      "error": "找不到活期儲蓄存款利率"
     },
     {
       "id": "obank",
       "name": "王道銀行",
       "source": "https://www.o-bank.com/zh-tw/retail/cm/ratemain/cm-deprate",
-      "demand": 0.705,
-      "demand_savings": 0.875,
+      "demand": 0.83,
+      "demand_savings": 1.0,
       "time": {
         "1": {
-          "fixed": 1.225,
-          "floating": 1.225
+          "fixed": 1.35,
+          "floating": 1.35
         },
         "3": {
-          "fixed": 1.255,
-          "floating": 1.255
+          "fixed": 1.38,
+          "floating": 1.38
         },
         "6": {
-          "fixed": 1.455,
-          "floating": 1.455
+          "fixed": 1.58,
+          "floating": 1.58
         },
         "9": {
-          "fixed": 1.515,
-          "floating": 1.515
+          "fixed": 1.64,
+          "floating": 1.64
         },
         "12": {
-          "fixed": 1.675,
-          "floating": 1.675
+          "fixed": 1.8,
+          "floating": 1.8
         },
         "24": {
-          "fixed": 1.68,
-          "floating": 1.68
+          "fixed": 1.805,
+          "floating": 1.805
         },
         "36": {
-          "fixed": 1.68,
-          "floating": 1.68
+          "fixed": 1.805,
+          "floating": 1.805
         }
       },
       "savings": {
         "12": {
-          "fixed": 1.715,
-          "floating": 1.715
+          "fixed": 1.84,
+          "floating": 1.84
         },
         "24": {
-          "fixed": 1.72,
-          "floating": 1.72
+          "fixed": 1.845,
+          "floating": 1.845
         },
         "36": {
-          "fixed": 1.725,
-          "floating": 1.725
+          "fixed": 1.85,
+          "floating": 1.85
         }
       },
       "status": "ok",
-      "fetched": "2026-12-23T15:33:22+08:00"
+      "fetched": "2026-12-24T15:39:07+08:00"
     },
     {
       "id": "hsbc",
       "name": "滙豐（台灣）",
       "source": "https://www.hsbc.com.tw/handicap-free/deposit-rate/",
       "demand": null,
-      "demand_savings": 0.655,
+      "demand_savings": 0.715,
       "time": {
         "1": {
-          "fixed": 1.225,
-          "floating": 1.225
+          "fixed": 1.35,
+          "floating": 1.35
         },
         "3": {
-          "fixed": 1.265,
-          "floating": 1.265
+          "fixed": 1.39,
+          "floating": 1.39
         },
         "6": {
-          "fixed": 1.395,
-          "floating": 1.395
+          "fixed": 1.52,
+          "floating": 1.52
         },
         "9": {
-          "fixed": 1.445,
-          "floating": 1.445
+          "fixed": 1.57,
+          "floating": 1.57
         },
         "12": {
-          "fixed": 1.655,
-          "floating": 1.655
+          "fixed": 1.8,
+          "floating": 1.8
         },
         "24": {
-          "fixed": 1.655,
-          "floating": 1.655
+          "fixed": 1.8,
+          "floating": 1.8
         },
         "36": {
-          "fixed": 1.655,
-          "floating": 1.655
+          "fixed": 1.8,
+          "floating": 1.8
         }
       },
       "savings": {},
       "status": "ok",
-      "fetched": "2026-12-23T15:33:22+08:00"
+      "fetched": "2026-12-24T15:39:07+08:00"
     },
     {
       "id": "next",
@@ -663,7 +664,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2026-12-23T15:33:22+08:00"
+      "fetched": "2026-12-24T15:39:07+08:00"
     },
     {
       "id": "cathay",
@@ -716,7 +717,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2026-12-23T15:33:22+08:00"
+      "fetched": "2026-12-24T15:39:07+08:00"
     },
     {
       "id": "esun",
@@ -769,166 +770,166 @@
         }
       },
       "status": "ok",
-      "fetched": "2026-12-23T15:33:22+08:00"
+      "fetched": "2026-12-24T15:39:07+08:00"
     },
     {
       "id": "yuanta",
       "name": "元大銀行",
       "source": "https://www.yuantabank.com.tw/bank/exchangeRate/twRate.do",
-      "demand": 0.655,
-      "demand_savings": 0.725,
+      "demand": 0.715,
+      "demand_savings": 0.785,
       "time": {
         "1": {
-          "floating": 1.225,
-          "fixed": 1.225
+          "floating": 1.35,
+          "fixed": 1.35
         },
         "3": {
-          "floating": 1.255,
-          "fixed": 1.255
+          "floating": 1.38,
+          "fixed": 1.41
         },
         "6": {
-          "floating": 1.385,
-          "fixed": 1.385
+          "floating": 1.51,
+          "fixed": 1.56
         },
         "9": {
-          "floating": 1.505,
-          "fixed": 1.505
+          "floating": 1.63,
+          "fixed": 1.66
         },
         "12": {
-          "floating": 1.655,
-          "fixed": 1.655
+          "floating": 1.78,
+          "fixed": 1.825
         },
         "24": {
-          "floating": 1.665,
-          "fixed": 1.665
+          "floating": 1.79,
+          "fixed": 1.83
         },
         "36": {
-          "floating": 1.67,
-          "fixed": 1.67
+          "floating": 1.795,
+          "fixed": 1.83
         }
       },
       "savings": {
         "12": {
-          "floating": 1.675,
-          "fixed": 1.675
+          "floating": 1.8,
+          "fixed": 1.85
         },
         "24": {
-          "floating": 1.68,
-          "fixed": 1.68
+          "floating": 1.805,
+          "fixed": 1.855
         },
         "36": {
-          "floating": 1.68,
-          "fixed": 1.68
+          "floating": 1.805,
+          "fixed": 1.855
         }
       },
       "status": "ok",
-      "fetched": "2026-12-23T15:33:22+08:00"
+      "fetched": "2026-12-24T15:39:07+08:00"
     },
     {
       "id": "kgi",
       "name": "凱基銀行",
       "source": "https://www.kgibank.com.tw/zh-tw/personal/interest-rate",
-      "demand": 0.705,
-      "demand_savings": 0.805,
+      "demand": 0.83,
+      "demand_savings": 0.93,
       "time": {
         "1": {
-          "fixed": 1.225,
-          "floating": 1.225
+          "fixed": 1.35,
+          "floating": 1.35
         },
         "3": {
-          "fixed": 1.285,
-          "floating": 1.285
+          "fixed": 1.41,
+          "floating": 1.41
         },
         "6": {
-          "fixed": 1.44,
-          "floating": 1.435
+          "fixed": 1.565,
+          "floating": 1.56
         },
         "9": {
-          "fixed": 1.555,
-          "floating": 1.545
+          "fixed": 1.68,
+          "floating": 1.67
         },
         "12": {
-          "fixed": 1.7,
-          "floating": 1.69
+          "fixed": 1.825,
+          "floating": 1.815
         },
         "24": {
-          "fixed": 1.705,
-          "floating": 1.71
+          "fixed": 1.83,
+          "floating": 1.835
         },
         "36": {
-          "fixed": 1.705,
-          "floating": 1.71
+          "fixed": 1.83,
+          "floating": 1.835
         }
       },
       "savings": {
         "12": {
-          "fixed": 1.725,
-          "floating": 1.715
+          "fixed": 1.85,
+          "floating": 1.84
         },
         "24": {
-          "fixed": 1.73,
-          "floating": 1.735
+          "fixed": 1.855,
+          "floating": 1.86
         },
         "36": {
-          "fixed": 1.73,
-          "floating": 1.735
+          "fixed": 1.855,
+          "floating": 1.86
         }
       },
       "status": "ok",
-      "fetched": "2026-12-23T15:33:22+08:00"
+      "fetched": "2026-12-24T15:39:07+08:00"
     },
     {
       "id": "scsb",
       "name": "上海商銀",
       "source": "https://ebank.scsb.com.tw/info/info/page#/info/ir/01/01",
-      "demand": 0.635,
-      "demand_savings": 0.745,
+      "demand": 0.76,
+      "demand_savings": 0.87,
       "time": {
         "1": {
-          "fixed": 1.225,
-          "floating": 1.225
+          "fixed": 1.35,
+          "floating": 1.34
         },
         "3": {
-          "fixed": 1.255,
-          "floating": 1.275
+          "fixed": 1.4,
+          "floating": 1.39
         },
         "6": {
-          "fixed": 1.425,
-          "floating": 1.415
+          "fixed": 1.56,
+          "floating": 1.55
         },
         "9": {
-          "fixed": 1.535,
-          "floating": 1.525
+          "fixed": 1.68,
+          "floating": 1.67
         },
         "12": {
-          "fixed": 1.645,
-          "floating": 1.645
+          "fixed": 1.815,
+          "floating": 1.805
         },
         "24": {
-          "fixed": 1.66,
-          "floating": 1.66
+          "fixed": 1.835,
+          "floating": 1.825
         },
         "36": {
-          "fixed": 1.66,
-          "floating": 1.66
+          "fixed": 1.85,
+          "floating": 1.84
         }
       },
       "savings": {
         "12": {
-          "fixed": 1.725,
-          "floating": 1.715
+          "fixed": 1.85,
+          "floating": 1.84
         },
         "24": {
-          "fixed": 1.735,
-          "floating": 1.72
+          "fixed": 1.875,
+          "floating": 1.865
         },
         "36": {
-          "fixed": 1.745,
-          "floating": 1.725
+          "fixed": 1.89,
+          "floating": 1.88
         }
       },
       "status": "ok",
-      "fetched": "2026-12-23T15:33:22+08:00"
+      "fetched": "2026-12-24T15:39:07+08:00"
     },
     {
       "id": "ubot",
@@ -1022,7 +1023,7 @@
       },
       "savings": {},
       "status": "ok",
-      "fetched": "2026-12-23T15:33:22+08:00"
+      "fetched": "2026-12-24T15:39:07+08:00"
     },
     {
       "id": "entie",
@@ -1075,7 +1076,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2026-12-23T15:33:22+08:00"
+      "fetched": "2026-12-24T15:39:07+08:00"
     },
     {
       "id": "line",
@@ -1116,7 +1117,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2026-12-23T15:33:22+08:00"
+      "fetched": "2026-12-24T15:39:07+08:00"
     },
     {
       "id": "dbs",
@@ -1180,249 +1181,249 @@
       "demand_savings": 0.625,
       "time": {
         "1": {
-          "fixed": 1.12,
-          "floating": 1.12
+          "fixed": 1.25,
+          "floating": 1.25
         },
         "3": {
-          "fixed": 0.99,
-          "floating": 0.99
+          "fixed": 1.1,
+          "floating": 1.1
         },
         "6": {
+          "fixed": 1.25,
+          "floating": 1.25
+        },
+        "9": {
           "fixed": 1.12,
           "floating": 1.12
         },
-        "9": {
-          "fixed": 0.99,
-          "floating": 0.99
-        },
         "12": {
-          "fixed": 1.04,
-          "floating": 1.04
+          "fixed": 1.15,
+          "floating": 1.15
         },
         "24": {
-          "fixed": 1.36,
-          "floating": 1.36
+          "fixed": 1.49,
+          "floating": 1.49
         },
         "36": {
-          "fixed": 1.39,
-          "floating": 1.39
+          "fixed": 1.525,
+          "floating": 1.525
         }
       },
       "savings": {
         "12": {
-          "fixed": 1.32,
-          "floating": 1.32
+          "fixed": 1.42,
+          "floating": 1.42
         },
         "24": {
-          "fixed": 1.36,
-          "floating": 1.36
+          "fixed": 1.49,
+          "floating": 1.49
         },
         "36": {
-          "fixed": 1.43,
-          "floating": 1.43
+          "fixed": 1.58,
+          "floating": 1.58
         }
       },
       "status": "ok",
-      "fetched": "2026-12-23T15:33:22+08:00"
+      "fetched": "2026-12-24T15:39:07+08:00"
     },
     {
       "id": "sunny",
       "name": "陽信銀行",
       "source": "https://www.sunnybank.com.tw/portal/pt/pt02001/PT02001Index.xhtml",
-      "demand": 0.61,
-      "demand_savings": 0.65,
+      "demand": 0.64,
+      "demand_savings": 0.7,
       "time": {
         "1": {
-          "fixed": 1.225,
-          "floating": 1.225
+          "fixed": 1.35,
+          "floating": 1.35
         },
         "3": {
-          "fixed": 1.285,
-          "floating": 1.285
+          "fixed": 1.41,
+          "floating": 1.41
         },
         "6": {
-          "fixed": 1.465,
-          "floating": 1.46
+          "fixed": 1.59,
+          "floating": 1.585
         },
         "9": {
-          "fixed": 1.58,
-          "floating": 1.575
+          "fixed": 1.705,
+          "floating": 1.7
         },
         "12": {
-          "fixed": 1.7,
-          "floating": 1.69
+          "fixed": 1.825,
+          "floating": 1.815
         },
         "24": {
-          "fixed": 1.715,
-          "floating": 1.715
+          "fixed": 1.84,
+          "floating": 1.84
         },
         "36": {
-          "fixed": 1.715,
-          "floating": 1.715
+          "fixed": 1.84,
+          "floating": 1.84
         }
       },
       "savings": {
         "12": {
-          "fixed": 1.725,
-          "floating": 1.725
+          "fixed": 1.85,
+          "floating": 1.85
         },
         "24": {
-          "fixed": 1.76,
-          "floating": 1.76
+          "fixed": 1.885,
+          "floating": 1.885
         },
         "36": {
-          "fixed": 1.77,
-          "floating": 1.77
+          "fixed": 1.895,
+          "floating": 1.895
         }
       },
       "status": "ok",
-      "fetched": "2026-12-23T15:33:22+08:00"
+      "fetched": "2026-12-24T15:39:07+08:00"
     },
     {
       "id": "taichung",
       "name": "台中銀行",
       "source": "https://ibank.tcbbank.com.tw/PIB/cb5/cb501002/CB501002_01.faces",
-      "demand": 0.705,
-      "demand_savings": 0.825,
+      "demand": 0.785,
+      "demand_savings": 0.905,
       "time": {
         "1": {
-          "fixed": 1.225,
-          "floating": 1.225
+          "fixed": 1.35,
+          "floating": 1.35
         },
         "3": {
-          "fixed": 1.29,
-          "floating": 1.285
+          "fixed": 1.415,
+          "floating": 1.41
         },
         "6": {
-          "fixed": 1.465,
-          "floating": 1.46
+          "fixed": 1.59,
+          "floating": 1.585
         },
         "9": {
-          "fixed": 1.58,
-          "floating": 1.575
+          "fixed": 1.705,
+          "floating": 1.7
         },
         "12": {
-          "fixed": 1.7,
-          "floating": 1.69
+          "fixed": 1.825,
+          "floating": 1.815
         },
         "24": {
-          "fixed": 1.715,
-          "floating": 1.705
+          "fixed": 1.84,
+          "floating": 1.83
         },
         "36": {
-          "fixed": 1.715,
-          "floating": 1.705
+          "fixed": 1.84,
+          "floating": 1.83
         }
       },
       "savings": {},
       "status": "ok",
-      "fetched": "2026-12-23T15:33:22+08:00"
+      "fetched": "2026-12-24T15:39:07+08:00"
     },
     {
       "id": "bop",
       "name": "板信銀行",
       "source": "https://www.bop.com.tw/Deposite/P361?tni=361",
-      "demand": 0.4,
-      "demand_savings": 0.75,
+      "demand": 0.525,
+      "demand_savings": 0.875,
       "time": {
         "1": {
-          "fixed": 1.225,
-          "floating": 1.225
+          "fixed": 1.35,
+          "floating": 1.35
         },
         "3": {
-          "fixed": 1.275,
-          "floating": 1.275
+          "fixed": 1.4,
+          "floating": 1.4
         },
         "6": {
-          "fixed": 1.425,
-          "floating": 1.415
+          "fixed": 1.55,
+          "floating": 1.54
         },
         "9": {
-          "fixed": 1.545,
-          "floating": 1.535
+          "fixed": 1.67,
+          "floating": 1.66
         },
         "12": {
-          "fixed": 1.68,
-          "floating": 1.66
+          "fixed": 1.805,
+          "floating": 1.785
         },
         "24": {
-          "fixed": 1.68,
-          "floating": 1.66
+          "fixed": 1.805,
+          "floating": 1.785
         },
         "36": {
-          "fixed": 1.68,
-          "floating": 1.66
+          "fixed": 1.805,
+          "floating": 1.785
         }
       },
       "savings": {
         "12": {
-          "fixed": 1.765,
-          "floating": 1.695
+          "fixed": 1.89,
+          "floating": 1.82
         },
         "24": {
-          "fixed": 1.765,
-          "floating": 1.695
+          "fixed": 1.89,
+          "floating": 1.82
         },
         "36": {
-          "fixed": 1.765,
-          "floating": 1.695
+          "fixed": 1.89,
+          "floating": 1.82
         }
       },
       "status": "ok",
-      "fetched": "2026-12-23T15:33:22+08:00"
+      "fetched": "2026-12-24T15:39:07+08:00"
     },
     {
       "id": "hwatai",
       "name": "華泰銀行",
       "source": "https://www.hwataibank.com.tw/personal/rate01-02/",
-      "demand": 0.375,
-      "demand_savings": 0.625,
+      "demand": 0.5,
+      "demand_savings": 0.725,
       "time": {
         "1": {
-          "fixed": 1.225,
-          "floating": 1.225
+          "fixed": 1.35,
+          "floating": 1.35
         },
         "3": {
-          "fixed": 1.275,
-          "floating": 1.275
+          "fixed": 1.4,
+          "floating": 1.4
         },
         "6": {
-          "fixed": 1.425,
-          "floating": 1.425
+          "fixed": 1.55,
+          "floating": 1.55
         },
         "9": {
-          "fixed": 1.545,
-          "floating": 1.545
+          "fixed": 1.67,
+          "floating": 1.67
         },
         "12": {
-          "fixed": 1.69,
-          "floating": 1.69
+          "fixed": 1.825,
+          "floating": 1.815
         },
         "24": {
-          "fixed": 1.695,
-          "floating": 1.695
+          "fixed": 1.82,
+          "floating": 1.82
         },
         "36": {
-          "fixed": 1.7,
-          "floating": 1.7
+          "fixed": 1.825,
+          "floating": 1.825
         }
       },
       "savings": {
         "12": {
-          "fixed": 1.725,
-          "floating": 1.705
+          "fixed": 1.85,
+          "floating": 1.84
         },
         "24": {
-          "fixed": 1.725,
-          "floating": 1.725
+          "fixed": 1.85,
+          "floating": 1.85
         },
         "36": {
-          "fixed": 1.735,
-          "floating": 1.735
+          "fixed": 1.86,
+          "floating": 1.86
         }
       },
       "status": "ok",
-      "fetched": "2026-12-23T15:33:22+08:00"
+      "fetched": "2026-12-24T15:39:07+08:00"
     },
     {
       "id": "tstar",
@@ -1475,60 +1476,60 @@
         }
       },
       "status": "ok",
-      "fetched": "2026-12-23T15:33:22+08:00"
+      "fetched": "2026-12-24T15:39:07+08:00"
     },
     {
       "id": "ktb",
       "name": "京城銀行",
       "source": "https://customer.ktb.com.tw/new/personal/interest_rate_inquire",
-      "demand": 0.59,
-      "demand_savings": 0.695,
+      "demand": 0.69,
+      "demand_savings": 0.795,
       "time": {
         "1": {
-          "floating": 1.215,
-          "fixed": 1.2
+          "floating": 1.34,
+          "fixed": 1.325
         },
         "3": {
-          "floating": 1.275,
-          "fixed": 1.25
+          "floating": 1.4,
+          "fixed": 1.375
         },
         "6": {
-          "floating": 1.415,
-          "fixed": 1.42
+          "floating": 1.54,
+          "fixed": 1.545
         },
         "9": {
-          "floating": 1.495,
-          "fixed": 1.53
+          "floating": 1.62,
+          "fixed": 1.655
         },
         "12": {
-          "floating": 1.655,
-          "fixed": 1.68
+          "floating": 1.78,
+          "fixed": 1.805
         },
         "24": {
-          "floating": 1.675,
-          "fixed": 1.7
+          "floating": 1.8,
+          "fixed": 1.825
         },
         "36": {
-          "floating": 1.7,
-          "fixed": 1.725
+          "floating": 1.825,
+          "fixed": 1.85
         }
       },
       "savings": {
         "12": {
-          "floating": 1.695,
-          "fixed": 1.72
+          "floating": 1.82,
+          "fixed": 1.845
         },
         "24": {
-          "floating": 1.71,
-          "fixed": 1.735
+          "floating": 1.835,
+          "fixed": 1.86
         },
         "36": {
-          "floating": 1.72,
-          "fixed": 1.745
+          "floating": 1.845,
+          "fixed": 1.87
         }
       },
       "status": "ok",
-      "fetched": "2026-12-23T15:33:22+08:00"
+      "fetched": "2026-12-24T15:39:07+08:00"
     },
     {
       "id": "cota",
