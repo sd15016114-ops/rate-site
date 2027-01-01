@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T16:33:09+08:00",
+  "updated": "2027-01-01T17:11:47+08:00",
   "banks": [
     {
       "id": "bot",
@@ -27,8 +27,9 @@
           }
         }
       },
-      "status": "ok",
-      "fetched": "2026-12-31T16:33:09+08:00"
+      "status": "stale",
+      "fetched": "2026-12-31T16:33:09+08:00",
+      "error": "找不到 USD 的利率"
     },
     {
       "id": "land",
@@ -56,8 +57,9 @@
           }
         }
       },
-      "status": "ok",
-      "fetched": "2026-12-31T16:33:09+08:00"
+      "status": "stale",
+      "fetched": "2026-12-31T16:33:09+08:00",
+      "error": "Page.goto: net::ERR_CONNECTION_RESET at https://rate.landbank.com.tw/zh-TW/Foreign/ForeignCurrencyDRate?mid=38\nCall log:\n  - navigating to \"https://rate.landbank.com.tw/zh-TW/Foreign/ForeignCurrencyDRate?mid=38\", waiting until \"domcontentloaded\"\n"
     },
     {
       "id": "mega",
@@ -86,7 +88,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2026-12-31T16:33:09+08:00"
+      "fetched": "2027-01-01T17:11:47+08:00"
     },
     {
       "id": "cathay",
@@ -115,7 +117,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2026-12-31T16:33:09+08:00"
+      "fetched": "2027-01-01T17:11:47+08:00"
     },
     {
       "id": "esun",
@@ -144,7 +146,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2026-12-31T16:33:09+08:00"
+      "fetched": "2027-01-01T17:11:47+08:00"
     }
   ]
 }
