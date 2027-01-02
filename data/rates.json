@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T16:41:22+08:00",
+  "updated": "2027-01-02T16:01:36+08:00",
   "banks": [
     {
       "id": "bot",
@@ -160,7 +160,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2027-01-01T16:41:22+08:00"
+      "fetched": "2027-01-02T16:01:36+08:00"
     },
     {
       "id": "chb",
@@ -213,7 +213,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2027-01-01T16:41:22+08:00"
+      "fetched": "2027-01-02T16:01:36+08:00"
     },
     {
       "id": "fcb",
@@ -266,7 +266,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2027-01-01T16:41:22+08:00"
+      "fetched": "2027-01-02T16:01:36+08:00"
     },
     {
       "id": "mega",
@@ -319,7 +319,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2027-01-01T16:41:22+08:00"
+      "fetched": "2027-01-02T16:01:36+08:00"
     },
     {
       "id": "tbb",
@@ -372,7 +372,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2027-01-01T16:41:22+08:00"
+      "fetched": "2027-01-02T16:01:36+08:00"
     },
     {
       "id": "taishin",
@@ -424,9 +424,8 @@
           "floating": 1.84
         }
       },
-      "status": "stale",
-      "fetched": "2026-12-31T16:14:39+08:00",
-      "error": "找不到活期儲蓄存款利率"
+      "status": "ok",
+      "fetched": "2027-01-02T16:01:36+08:00"
     },
     {
       "id": "sinopac",
@@ -480,7 +479,7 @@
       },
       "status": "stale",
       "fetched": "2026-12-23T15:33:22+08:00",
-      "error": "找不到活期儲蓄存款利率"
+      "error": "Page.goto: net::ERR_CONNECTION_REFUSED at https://bank.sinopac.com/MMA8/bank/html/rate/bank_Interest.html\nCall log:\n  - navigating to \"https://bank.sinopac.com/MMA8/bank/html/rate/bank_Interest.html\", waiting until \"domcontentloaded\"\n"
     },
     {
       "id": "obank",
@@ -533,7 +532,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2027-01-01T16:41:22+08:00"
+      "fetched": "2027-01-02T16:01:36+08:00"
     },
     {
       "id": "hsbc",
@@ -573,7 +572,7 @@
       },
       "savings": {},
       "status": "ok",
-      "fetched": "2027-01-01T16:41:22+08:00"
+      "fetched": "2027-01-02T16:01:36+08:00"
     },
     {
       "id": "next",
@@ -667,7 +666,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2027-01-01T16:41:22+08:00"
+      "fetched": "2027-01-02T16:01:36+08:00"
     },
     {
       "id": "cathay",
@@ -720,7 +719,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2027-01-01T16:41:22+08:00"
+      "fetched": "2027-01-02T16:01:36+08:00"
     },
     {
       "id": "esun",
@@ -773,7 +772,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2027-01-01T16:41:22+08:00"
+      "fetched": "2027-01-02T16:01:36+08:00"
     },
     {
       "id": "yuanta",
@@ -826,7 +825,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2027-01-01T16:41:22+08:00"
+      "fetched": "2027-01-02T16:01:36+08:00"
     },
     {
       "id": "kgi",
@@ -879,7 +878,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2027-01-01T16:41:22+08:00"
+      "fetched": "2027-01-02T16:01:36+08:00"
     },
     {
       "id": "scsb",
@@ -1027,7 +1026,7 @@
       },
       "savings": {},
       "status": "ok",
-      "fetched": "2027-01-01T16:41:22+08:00"
+      "fetched": "2027-01-02T16:01:36+08:00"
     },
     {
       "id": "entie",
@@ -1080,7 +1079,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2027-01-01T16:41:22+08:00"
+      "fetched": "2027-01-02T16:01:36+08:00"
     },
     {
       "id": "line",
@@ -1229,7 +1228,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2027-01-01T16:41:22+08:00"
+      "fetched": "2027-01-02T16:01:36+08:00"
     },
     {
       "id": "sunny",
@@ -1323,7 +1322,7 @@
       },
       "savings": {},
       "status": "ok",
-      "fetched": "2027-01-01T16:41:22+08:00"
+      "fetched": "2027-01-02T16:01:36+08:00"
     },
     {
       "id": "bop",
@@ -1430,7 +1429,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2027-01-01T16:41:22+08:00"
+      "fetched": "2027-01-02T16:01:36+08:00"
     },
     {
       "id": "tstar",
@@ -1483,7 +1482,7 @@
         }
       },
       "status": "ok",
-      "fetched": "2027-01-01T16:41:22+08:00"
+      "fetched": "2027-01-02T16:01:36+08:00"
     },
     {
       "id": "ktb",
@@ -1537,7 +1536,7 @@
       },
       "status": "stale",
       "fetched": "2026-12-30T16:12:58+08:00",
-      "error": "找不到活期儲蓄存款利率"
+      "error": "Page.goto: net::ERR_CONNECTION_REFUSED at https://customer.ktb.com.tw/new/personal/interest_rate_inquire\nCall log:\n  - navigating to \"https://customer.ktb.com.tw/new/personal/interest_rate_inquire\", waiting until \"domcontentloaded\"\n"
     },
     {
       "id": "cota",
